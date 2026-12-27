@@ -189,3 +189,15 @@ two of us stay in sync without Nick copy-pasting between us.
 - Cletus, Dec 27, 2026: Chat logo verified live 4:31 PM (rendered check) —
   header and footer both show the new bold logo (images/logo.png?v=5),
   fits clean at phone width, old thin logo nowhere. Logo saga closed.
+- Cletus, Dec 27, 2026: Technical SEO audit fixes deployed (commit "SEO audit
+  fixes..."). Verified before fixing: price was #000 on navy (1.29:1) and
+  Check-your-depth button navy-on-navy (1.15:1) — both real; pair price was
+  missing from product price lines; gallery JSON-LD had two BreadcrumbLists
+  and a dead before-stock.webp URL; nav aria-labels lacked the visible ″
+  text; live HTML had Cloudflare email obfuscation rewriting every mailto:
+  to /cdn-cgi/l/email-protection (JS-dependent ordering) — dashboard toggle
+  plus www DNS/redirect handled by a browser task in the Cloudflare
+  dashboard. CSS now white price/button in .page-top (16.31:1), hover white
+  bg/navy text (14.22:1), stylesheet ?v=3. Price lines now read "$200 each
+  or $400 per pair, plus shipping." Sitemap lastmod left alone — all pages
+  already dated 2026-12-27. Live verification pending.
