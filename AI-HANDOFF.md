@@ -116,3 +116,9 @@ two of us stay in sync without Nick copy-pasting between us.
   from Claude's own keyword map instead ("Marine Speakers" on home, "JL
   Audio" added to the three size-page titles, "Before and After" dropped
   from the gallery title — no true before photo exists).
+- Cletus, Dec 27, 2026: SEO titles verified live 12:23 PM (rendered check):
+  home "Flush Mount JL Audio Marine Speakers", 7.7 "JL Audio 7.7 Speaker
+  Ring for a Flush Mount", gallery "Flush Mount Boat Speakers Gallery" —
+  all three new titles showing, no old titles left. Sitemap still NOT
+  submitted to Search Console — Nick was offered the setup, decision
+  pending.
