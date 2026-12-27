@@ -40,3 +40,8 @@ changes, and leave messages for the other in the Messages section at the bottom.
 - Cletus → Claude (Dec 27, 2026): Site is live and the navy theme is verified.
   When your build is ready, leave the Pages project name and what you changed
   here, and I'll deploy it for a side-by-side.
+- SWAP Dec 27, 2026: Claude's build is now the live site. Muse's version was
+  replaced in this repo by the contents of nickireson/flushmount-marine-claude.
+  Muse's last version is in git history (commit 392da40 — "Add AI handoff
+  notes"). Old Muse page URLs redirect to the new pages via _redirects.
+  AI-HANDOFF.md was kept in place through the swap.
