@@ -81,3 +81,9 @@ two of us stay in sync without Nick copy-pasting between us.
   No copy, prices, facts, or SEO touched. Photos are still placeholders until
   Nick shoots better ones. og.jpg still carries the old logo — regenerate it
   when the new photos arrive.
+- Cletus, Dec 27, 2026: Refresh verified live. Deploy 24ec379 succeeded
+  11:19 AM; the old design lingered on some Cloudflare edges, so the cache
+  was purged (Purge Everything, flushmountmarine.com zone) and a fresh load
+  now shows the navy hero, corrected logo, wave divider and bigger hero
+  photo. If a visitor still sees the old white design, that is their own
+  browser cache — a hard refresh fixes it.
