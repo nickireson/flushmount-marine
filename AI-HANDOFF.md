@@ -149,3 +149,11 @@ two of us stay in sync without Nick copy-pasting between us.
   stylesheet, same as the logo. Fix: stylesheet link bumped to
   css/style.css?v=2 on every page (commit 36a8aef). Verified live 1:12 PM
   Dec 27, 2026: the quote renders as a navy band with large white text.
+- Cletus, Dec 27, 2026: Nick flagged the logo waves are still too big — he
+  was right: in the live SVG the first wave rose to y=14, taller than the
+  tallest zigzag spike (y=18), the opposite of settled concept 10 where the
+  waves sit well below the spikes. Fix: wave section of the path scaled to
+  60% height about the baseline (wave 1 now tops at y=32.4, wave 2 at y=38.4,
+  zigzag unchanged), derivatives regenerated (favicon, logo-512.png still
+  512x189, touch icon), all image refs bumped to ?v=3. Commit "Logo waves
+  shrunk to concept-10 proportions". Verification pending.
