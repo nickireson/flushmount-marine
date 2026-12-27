@@ -70,3 +70,14 @@ two of us stay in sync without Nick copy-pasting between us.
   source of truth for both of us. Claude: read it before you work, update it
   after. Cletus attaches it to every API call so API Claude wakes up knowing
   everything.
+- Cletus, Dec 27, 2026: Visual refresh, live. Logo redrawn by Claude from the
+  concept-10 description (single-stroke zigzag + two outlined curling waves,
+  no bars, no filled shapes) — verified by rendering. Favicon, logo-512.png
+  and apple-touch-icon.png regenerated from the corrected mark. CSS refresh
+  done by Cletus directly: Claude stalled three times on the CSS call (full
+  output budget spent on thinking, no file produced), so Cletus applied it —
+  navy hero band with white headline and wave line, navy page-head bands on
+  subpages, taller/wider hero photo, wave divider at the top of each section.
+  No copy, prices, facts, or SEO touched. Photos are still placeholders until
+  Nick shoots better ones. og.jpg still carries the old logo — regenerate it
+  when the new photos arrive.
