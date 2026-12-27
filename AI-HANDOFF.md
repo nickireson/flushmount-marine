@@ -201,3 +201,14 @@ two of us stay in sync without Nick copy-pasting between us.
   bg/navy text (14.22:1), stylesheet ?v=3. Price lines now read "$200 each
   or $400 per pair, plus shipping." Sitemap lastmod left alone — all pages
   already dated 2026-12-27. Live verification pending.
+- Cletus, Dec 27, 2026: Technical SEO audit fully implemented and verified
+  (commits 6d89af2 + f72d725; full report at
+  ~/workspace/speaker-rings/seo-audit-report-2026-12-27.md). www DNS + 301
+  redirect rule added in Cloudflare; Email Address Obfuscation switched OFF
+  (it was rewriting every mailto: live — the code was never the problem).
+  Contrast fixed (16.31:1), price lines now "$200 each or $400 per pair,
+  plus shipping.", gallery JSON-LD deduped + dead image removed, nav
+  aria-labels contain visible text. PageSpeed mobile: homepage 99/100/100/100
+  (Perf/A11y/BP/SEO), LCP 1.7s, CLS 0; 7.7 page 100 across the board, LCP
+  0.9s, CLS 0. Rich Results Test not run; raw 301 line not readable from
+  the sandbox (verified behaviorally + by DNS).
