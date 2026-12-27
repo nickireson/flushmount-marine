@@ -135,4 +135,13 @@ two of us stay in sync without Nick copy-pasting between us.
   (live logo.svg bytes match the repo's corrected file exactly, rendered and
   confirmed; a cache-busting fetch renders the right logo). Fix: all logo,
   favicon and touch-icon references bumped to ?v=2 on every page, so every
-  browser fetches a fresh copy. Commit "Logo cache-bust (?v=2)".
+  browser fetches a fresh copy. Commit "Logo cache-bust (?v=2)". Verified
+  live 1:09 PM Dec 27, 2026 (rendered check): header and footer both show
+  the corrected logo, header URL confirmed images/logo.svg?v=2. First load
+  at 1:07 PM still showed the old HTML — the deploy was still propagating —
+  and it landed on reload.
+- Cletus, Dec 27, 2026: added Nick's price-anchor pitch to the comparison
+  page (commit 2f13f52): a navy band after the table — "An offshore fishing
+  boat costs $100,000 to over a million dollars. You just spent $800 on a
+  set of speakers. Are you really going to mount them with a plastic ring
+  that sticks out like a sore thumb?" Verification pending.
