@@ -87,3 +87,12 @@ two of us stay in sync without Nick copy-pasting between us.
   now shows the navy hero, corrected logo, wave divider and bigger hero
   photo. If a visitor still sees the old white design, that is their own
   browser cache — a hard refresh fixes it.
+- Nick, Dec 27, 2026: approved the comparison page — build it. Also asked
+  Claude for a full-site SEO optimization (headers, schema markup) and a
+  keyword research plan. This is a test: rank without Deb's help, picking
+  easy keywords with little to no competition.
+- Cletus, Dec 27, 2026: comparison page built directly (not via Claude):
+  /ways-to-fix-a-speaker-that-sticks-out — five fixes compared (molded ring,
+  Starboard spacer, printed PETG ring, JL Luxe, DIY standoff), a "which fix
+  fits your boat" section, FAQPage schema, linked from the homepage table,
+  the problem page, the footer nav on every page, and the sitemap.
