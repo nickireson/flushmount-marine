@@ -161,3 +161,8 @@ two of us stay in sync without Nick copy-pasting between us.
   with the tallest spike the highest point of the mark. Nuance from the
   check: the first wave's crest sits only modestly below the tallest spike
   — clear, not dramatic — so Nick may still want them smaller.
+- Cletus, Dec 27, 2026: Nick said the waves should be about 1/3 the size of
+  the version shown to him, so the wave section was scaled to 1/3 its height
+  (wave 1 now tops at y=50.8, wave 2 at y=52.8, zigzag unchanged), derivatives
+  regenerated, all image refs bumped to ?v=4. Commit "Logo waves to one-third
+  size". Verification pending.
