@@ -175,3 +175,14 @@ two of us stay in sync without Nick copy-pasting between us.
   audio to water, no breaking-wave curls. First clean draft built as
   logos/logo-sketch-v1.svg, shown to Nick in chat, awaiting his reaction.
   Site logo stays at ?v=4 until he approves a new version.
+- Cletus, Dec 27, 2026: Logo saga closed. Nick stopped the chat iteration at
+  4:20 PM ("getting worse and worse, just stop"), then Claude (Chat) made the
+  final logo — bold filled audio spikes flowing into three curling waves,
+  FLUSHMOUNT MARINE below. Nick approved it and said put it on the site.
+  Deployed: header/footer now use images/logo.png (transparent, from
+  logos/logo-chat-final.png, 2048x682), favicon.png + apple-touch-icon.png
+  regenerated from the mark, images/logo-512.png regenerated (512x170,
+  JSON-LD height updated 189 to 170), images/og.jpg rebuilt with the new
+  logo, all refs bumped to ?v=5, old logo.svg/favicon.svg removed. Commit
+  "Chat logo live: logo.png, favicon, touch icon, og.jpg (?v=5)". Verification
+  pending.
