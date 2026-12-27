@@ -156,4 +156,8 @@ two of us stay in sync without Nick copy-pasting between us.
   60% height about the baseline (wave 1 now tops at y=32.4, wave 2 at y=38.4,
   zigzag unchanged), derivatives regenerated (favicon, logo-512.png still
   512x189, touch icon), all image refs bumped to ?v=3. Commit "Logo waves
-  shrunk to concept-10 proportions". Verification pending.
+  shrunk to concept-10 proportions". Verified live 4:01 PM Dec 27, 2026:
+  header logo is images/logo.svg?v=3, waves read smaller than the zigzag
+  with the tallest spike the highest point of the mark. Nuance from the
+  check: the first wave's crest sits only modestly below the tallest spike
+  — clear, not dramatic — so Nick may still want them smaller.
