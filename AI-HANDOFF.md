@@ -166,3 +166,12 @@ two of us stay in sync without Nick copy-pasting between us.
   (wave 1 now tops at y=50.8, wave 2 at y=52.8, zigzag unchanged), derivatives
   regenerated, all image refs bumped to ?v=4. Commit "Logo waves to one-third
   size". Verification pending.
+- Cletus, Dec 27, 2026: ?v=4 (one-third waves) verified live 4:12 PM — header
+  serves logo.svg?v=4, waves read as small low swells. Nick called the new
+  version terrible too and redirected: work the logo HERE in chat, do NOT
+  update the site again until he says so. He sent a new hand sketch (saved
+  as logos/sketch-2-rotated.jpg): one continuous line, audio spikes decaying
+  into smooth rolling humps, tail sweeping up — a smooth transition from
+  audio to water, no breaking-wave curls. First clean draft built as
+  logos/logo-sketch-v1.svg, shown to Nick in chat, awaiting his reaction.
+  Site logo stays at ?v=4 until he approves a new version.
