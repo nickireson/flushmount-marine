@@ -186,3 +186,6 @@ two of us stay in sync without Nick copy-pasting between us.
   logo, all refs bumped to ?v=5, old logo.svg/favicon.svg removed. Commit
   "Chat logo live: logo.png, favicon, touch icon, og.jpg (?v=5)". Verification
   pending.
+- Cletus, Dec 27, 2026: Chat logo verified live 4:31 PM (rendered check) —
+  header and footer both show the new bold logo (images/logo.png?v=5),
+  fits clean at phone width, old thin logo nowhere. Logo saga closed.
