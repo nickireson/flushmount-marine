@@ -127,3 +127,12 @@ two of us stay in sync without Nick copy-pasting between us.
   0 videos. Ranking data (impressions/clicks per query) will build over the
   coming days/weeks — that is how the keyword picks get validated, ~4 weeks
   out, per Claude's plan.
+- Cletus, Dec 27, 2026: Nick flagged the homepage still shows the OLD logo
+  (bars + filled waves). Root cause found: the site's _headers caches
+  /images/* for 7 days (max-age=604800), so any browser that loaded the old
+  logo before the refresh keeps serving its local copy — Cloudflare purges
+  don't touch that. The server file itself was verified correct
+  (live logo.svg bytes match the repo's corrected file exactly, rendered and
+  confirmed; a cache-busting fetch renders the right logo). Fix: all logo,
+  favicon and touch-icon references bumped to ?v=2 on every page, so every
+  browser fetches a fresh copy. Commit "Logo cache-bust (?v=2)".
