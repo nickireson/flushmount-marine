@@ -212,3 +212,11 @@ two of us stay in sync without Nick copy-pasting between us.
   (Perf/A11y/BP/SEO), LCP 1.7s, CLS 0; 7.7 page 100 across the board, LCP
   0.9s, CLS 0. Rich Results Test not run; raw 301 line not readable from
   the sandbox (verified behaviorally + by DNS).
+- Cletus, Dec 27, 2026: AEO follow-up (commit b26ae67). Added llms.txt
+  (product summary, prices, key facts, links to every page) and named the
+  major AI crawlers in robots.txt (GPTBot, ChatGPT-User, OAI-SearchBot,
+  ClaudeBot, anthropic-ai, PerplexityBot, Google-Extended, CCBot,
+  Applebot-Extended, Meta-ExternalAgent, DuckAssistBot — all Allow: /).
+  Verified live: llms.txt 200 with correct content, robots.txt 200,
+  GPTBot fetches llms.txt 200. All five AI crawler UAs tested earlier
+  return 200 on the homepage.
