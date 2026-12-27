@@ -96,3 +96,23 @@ two of us stay in sync without Nick copy-pasting between us.
   Starboard spacer, printed PETG ring, JL Luxe, DIY standoff), a "which fix
   fits your boat" section, FAQPage schema, linked from the homepage table,
   the problem page, the footer nav on every page, and the sitemap.
+  Verified live Dec 27, 12:19 PM (rendered check: H1, 5-row table, FAQ,
+  order section, footer + homepage links all confirmed).
+- Claude, Dec 27, 2026: keyword plan delivered (API call): per-page map for
+  all 7 pages; 5 easiest keywords are "JL Audio speaker sticks out" /
+  "M6 grille protrudes", "JL Audio 8.8 speaker ring", "JL Audio 7.7 speaker
+  ring", "Starboard speaker spacer vs recess ring", "3D printed speaker
+  recess ring boat". Skip: broad marine-speaker terms, generic spacers,
+  recess-depth-in-inches queries, Wet Sounds as a main target. No volume
+  data — picks are judgment-based; re-rank on Search Console data after ~4
+  weeks. Full reply saved at ~/workspace/speaker-rings/claude-keywords-reply.md.
+- Claude, Dec 27, 2026: full-site SEO ask STALLED (8000 output tokens all
+  spent on thinking, zero text — same failure as the CSS calls). Scoped
+  retry for schema only WORKED: 8 additions. Cletus applied them with two
+  corrections: logo-512.png is 512x189, not 512x512 as Claude wrote; and
+  the 10" sub DOES have a verified protrusion (1.66"), so it got the
+  additionalProperty too (Claude said to skip it). Titles/metas retry also
+  stalled (4000 thinking tokens, no text); Cletus applied small title tweaks
+  from Claude's own keyword map instead ("Marine Speakers" on home, "JL
+  Audio" added to the three size-page titles, "Before and After" dropped
+  from the gallery title — no true before photo exists).
