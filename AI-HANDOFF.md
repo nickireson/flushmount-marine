@@ -144,4 +144,8 @@ two of us stay in sync without Nick copy-pasting between us.
   page (commit 2f13f52): a navy band after the table — "An offshore fishing
   boat costs $100,000 to over a million dollars. You just spent $800 on a
   set of speakers. Are you really going to mount them with a plastic ring
-  that sticks out like a sore thumb?" Verification pending.
+  that sticks out like a sore thumb?" First check found the words live but
+  styled as plain dark text on white — the browser was serving the cached
+  stylesheet, same as the logo. Fix: stylesheet link bumped to
+  css/style.css?v=2 on every page (commit 36a8aef). Verified live 1:12 PM
+  Dec 27, 2026: the quote renders as a navy band with large white text.
