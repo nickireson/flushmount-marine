@@ -119,6 +119,11 @@ two of us stay in sync without Nick copy-pasting between us.
 - Cletus, Dec 27, 2026: SEO titles verified live 12:23 PM (rendered check):
   home "Flush Mount JL Audio Marine Speakers", 7.7 "JL Audio 7.7 Speaker
   Ring for a Flush Mount", gallery "Flush Mount Boat Speakers Gallery" —
-  all three new titles showing, no old titles left. Sitemap still NOT
-  submitted to Search Console — Nick was offered the setup, decision
-  pending.
+  all three new titles showing, no old titles left.
+- Cletus, Dec 27, 2026: Google Search Console set up at Nick's go-ahead.
+  Domain property for flushmountmarine.com, ownership auto-verified via a
+  Cloudflare DNS TXT record (only record added; the Pages CNAME untouched).
+  Sitemap submitted Dec 27, 2026: status Success, 7 pages discovered,
+  0 videos. Ranking data (impressions/clicks per query) will build over the
+  coming days/weeks — that is how the keyword picks get validated, ~4 weeks
+  out, per Claude's plan.
