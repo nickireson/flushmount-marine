@@ -59,6 +59,9 @@ a:hover{text-decoration-thickness:2px}
 .page-top .crumbs li+li::before{color:#9db4cc}
 .page-top h1{max-width:19ch;font-size:clamp(2.1rem,4.8vw,3.6rem);color:#fff}
 .page-top .lead{max-width:41rem;margin-top:1.2rem;color:#d5e0ec}
+.page-top .price{color:#fff}
+.page-top .btn.line{color:#fff;border-color:#fff}
+.page-top .btn.line:hover{background:#fff;color:var(--navy);border-color:#fff}
 .crumbs{font-size:.92rem;margin-bottom:1.3rem}
 .crumbs ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
 .crumbs li+li::before{content:"/";margin-right:.5rem;color:#6a7482}
