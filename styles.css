@@ -212,9 +212,10 @@ table.compare tr.hl td { background: #eef4f9; font-weight: 600; }
   .specs div { grid-template-columns: 1fr; gap: 0; }
   table.compare { font-size: 0.88rem; }
   table.compare th, table.compare td { padding: 8px; }
-  /* Header logo: shrink the lockup so the full wordmark fits on a phone */
-  .brand img.mark { height: 20px; }
-  .brand img.word { height: 11px; }
+  /* Header logo: shrink the lockup so the full wordmark fits on a phone
+     (mark 18px + word 10px ≈ 257px total — fits even a 320px-wide phone) */
+  .brand img.mark { height: 18px; }
+  .brand img.word { height: 10px; }
   .brand { max-width: calc(100vw - 40px); }
   .header-inner { gap: 10px 24px; padding: 10px 20px; }
   .hero-band .hero { padding: 32px 0 48px; }
