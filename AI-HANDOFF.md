@@ -257,3 +257,19 @@ two of us stay in sync without Nick copy-pasting between us.
   deployed), so the exact copy was re-confirmed by direct fetch instead.
   Do not trust quoted verdicts from that report; the fetches above are
   authoritative.
+
+- Cletus, Dec 27, 2026: Brand rebalance (commit dc52933) — Nick: the site
+  leaned on JL too hard; all three brands make nearly identical sizes.
+  Homepage H1 now "Your speakers stick out. This ring sets them flush."
+  (was "Your JL Audio speakers..."); hero line now "For JL Audio, Wet
+  Sounds, and Modus marine speakers"; size cards are size-first (7.7"/8.8"/
+  10" sub speaker ring) with the 8.8 card naming all three brands; installer
+  section "next JL, Wet Sounds, or Modus install"; FAQ "Will this work with
+  the speakers I already own?" names the 8.8 fit. 8.8 page H1 + lead now
+  lead with all three brands (JL M6 / REVO 8 / MZS-8.8, all ~1.4" out).
+  Problem page H1 + lead now brand-neutral, noting Wet Sounds/Modus 8.8s
+  stand out 1.38"-1.46". Comparison lead now "A marine speaker sticks
+  out". llms.txt intro + Learn link updated. Deliberately NOT changed:
+  page URLs, <title> tags (keep the JL search terms ranking), 7.7 and 10"
+  page H1s/leads (those rings are JL-only on specs checked), Product
+  JSON-LD names. Live verification pending.
