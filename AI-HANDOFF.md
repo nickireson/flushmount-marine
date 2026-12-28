@@ -288,3 +288,32 @@ two of us stay in sync without Nick copy-pasting between us.
   verbatim matches on the new sentences are the reliable signal. Tab title
   and nav/footer links still read JL-only — deliberate (URLs + title tags
   kept for search), noted by the check.
+
+- Cletus, Dec 27, 2026: Meta Pixel INSTALLED AND VERIFIED LIVE (commit
+  b4b756c). Nick asked how to target Meta ads at people who searched
+  marine audio; the answer is the Pixel, not search targeting — Meta has
+  no search-intent targeting. What happens in real life (search, land on
+  a site, Pixel reports the visit, retargeting follows you on Facebook)
+  is exactly the loop this sets up. Flow: Meta Business Manager
+  connected; active ad account 1912142392517492 (has payment method);
+  no dataset existed. Pixel creation first failed: Pixel Terms of
+  Service not accepted for the account. Events Manager then blocked
+  "Connect data" because the ad account was in no business portfolio.
+  Nick created the portfolio "Flush Mount Marine" himself in the live
+  browser (business_id 1160074073539104), ad account + Flush Mount
+  Marine Page only — NOT the prefilled "Foothills Disposal" name. No
+  separate Pixel Terms screen ever appeared in the flow; the dataset
+  "FlushMount Marine" was created (ID 1435539145123839) and the install
+  page shown. Base code installed by script on all 8 HTML pages just
+  before </head> (install-pixel.py in ~/workspace/speaker-rings/),
+  validated (exactly once per page, tags balanced), pushed as b4b756c.
+  VERIFIED LIVE Dec 27, 2026 ~8:53 PM: live homepage HTTP 200 contains
+  fbq('init', '1435539145123839') once + fbevents.js. No CSP in
+  _headers blocks it. Next: click Continue in Events Manager to finish
+  setup; Automatic Advanced Matching is pointless here (site collects
+  no customer data — orders go by email, no forms), so skip it. After
+  that, build the two audiences: cold interests (JL Audio, Wet Sounds,
+  marine electronics, offshore fishing, center console) and retargeting
+  of site visitors. Google Search is the only place true
+  search-intent targeting exists (keywords like "JL Audio 8.8 speaker
+  ring").
