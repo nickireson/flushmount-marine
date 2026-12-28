@@ -342,3 +342,20 @@ two of us stay in sync without Nick copy-pasting between us.
   "Continue" on that screen once it enables, then skips Automatic
   Advanced Matching. No campaign, ad set or audience created; nothing
   else changed.
+
+- Cletus, Dec 27, 2026: Pixel setup EFFECTIVELY COMPLETE (verified
+  10:43-10:44 PM). The install wizard's "Continue" button NEVER
+  enabled all evening (first checked 8:50 PM, last 10:43 PM, four
+  real PageViews, multiple reloads) — but it no longer matters:
+  dataset Overview now reads "Finish setting up Meta Pixel with web
+  events — 50% complete" with "Set up Meta Pixel" ticked complete.
+  Events table: PageView, 27 total events, status Active, last
+  received 47 min before the check. Settings verified: Dataset ID
+  1435539145123839, Creator Nick Ireson, Dec 27, 2026, Owner "Flush
+  Mount Marine" (1160074073539104), ad account 1912142392517492.
+  Automatic Advanced Matching: OFF (switch off), Automatic events
+  Off, Core setup Off — nothing changed in Settings. The only
+  remaining Overview item is optional "Set up events" (extra events
+  beyond PageView) — not needed. The Monday 9:13am reminder to Nick
+  was rewritten to report completion instead of asking him to tap
+  Continue. No campaign, ad set or audience created.
