@@ -273,3 +273,18 @@ two of us stay in sync without Nick copy-pasting between us.
   page URLs, <title> tags (keep the JL search terms ranking), 7.7 and 10"
   page H1s/leads (those rings are JL-only on specs checked), Product
   JSON-LD names. Live verification pending.
+
+- Cletus, Dec 27, 2026: Brand rebalance VERIFIED LIVE (rendered check
+  9421f4d9, 7:36-7:37 PM, fresh hard refresh at phone width). Homepage H1,
+  hero line, size cards, installer line, and FAQ all show the new
+  three-brand copy verbatim; 8.8 page heading + lead show the new copy
+  (the check saw the three-brand sentence verbatim — it only exists in
+  the new deploy); problem page heading + lead verbatim. No horizontal
+  overflow. Note: the check's report again paraphrased one sentence tail
+  on the 8.8 lead ("To make the speaker sit flush...") — that sentence is
+  not in the deployed file; the file on disk (dc52933) was re-read and
+  ends "That's about a third more than the 7.7. One ring sets any of them
+  back level." Same paraphrase failure mode as the previous check; the
+  verbatim matches on the new sentences are the reliable signal. Tab title
+  and nav/footer links still read JL-only — deliberate (URLs + title tags
+  kept for search), noted by the check.
