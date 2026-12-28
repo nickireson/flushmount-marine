@@ -244,3 +244,16 @@ two of us stay in sync without Nick copy-pasting between us.
   comparison-page cost FAQ, llms.txt intro + product lines. No $400 remains
   on the site. (First push of this change had a mangled commit message from
   shell $ expansion; amended to ad0d2dd and force-pushed.)
+
+- Cletus, Dec 27, 2026: Fit guide + $349 pair price VERIFIED LIVE (direct
+  text fetches, crawled 00:30-00:31 UTC). All five pages serve the exact
+  deployed copy: 8.8 fit table (JL / REVO 8 / Modus 8.8), 7.7 fit table
+  (JL only; REVO 6 + Modus 7.7 won't sit flush), 10" fit table (JL only;
+  REVO 10 unconfirmed), homepage + comparison FAQs, $349 pair price on all
+  three size pages and both cost FAQs, footer disclaimer with Modus. Note:
+  the rendered browser check (7c4bd070) confirmed the sections exist, no
+  screw-pattern language, no overflow, and the footer — but its report
+  paraphrased the table verdicts (invented wording/numbers that were never
+  deployed), so the exact copy was re-confirmed by direct fetch instead.
+  Do not trust quoted verdicts from that report; the fetches above are
+  authoritative.
