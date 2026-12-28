@@ -359,3 +359,18 @@ two of us stay in sync without Nick copy-pasting between us.
   beyond PageView) — not needed. The Monday 9:13am reminder to Nick
   was rewritten to report completion instead of asking him to tap
   Continue. No campaign, ad set or audience created.
+
+- Cletus, Dec 28, 2026: Search Console Product/Merchant schema fixes
+  (commit f147f61). Two GSC notices arrived Dec 28: Merchant listings
+  missing shippingDetails, hasMerchantReturnPolicy, availability; and
+  Product snippets missing aggregateRating, review, availability.
+  FIXED AND VERIFIED LIVE: availability added as PreOrder to all 6
+  offers (single $200 + pair $349 on each of the 7.7/8.8/10" pages) —
+  PreOrder because the site says every ring is built to order, not
+  stocked. Live check Dec 28: 2 PreOrder occurrences per size page.
+  NOT fixed, needs Nick: aggregateRating/review can only come from
+  real customer reviews — never fake those, Google penalizes invented
+  review markup. shippingDetails needs his shipping cost (or how it is
+  calculated — currently quoted per order by ZIP) and build/ship time;
+  hasMerchantReturnPolicy needs his actual returns stance. Both asked
+  Dec 28; nothing invented.
