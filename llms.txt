@@ -1,6 +1,6 @@
 # FlushMount Marine
 
-> Molded fiberglass recess rings that set JL Audio marine speakers back flush with the mounting surface. A stock JL speaker grille stands 1.03 to 1.66 inches off the console; one ring takes all of it back below the surface. $200 per ring or $349 per pair, plus shipping. Made to order in Tennessee. Order by email: nick.imcboatworks@gmail.com
+> Molded fiberglass recess rings that set marine speakers back flush with the mounting surface — JL Audio, Wet Sounds, and Modus. A stock grille stands 1.03 to 1.66 inches off the console; one ring takes all of it back below the surface. $200 per ring or $349 per pair, plus shipping. Made to order in Tennessee. Order by email: nick.imcboatworks@gmail.com
 
 ## Products
 
@@ -10,7 +10,7 @@
 
 ## Learn
 
-- [Why JL speakers stick out](https://flushmountmarine.com/jl-audio-speaker-sticks-out): Measured grille protrusion for every JL M6 size, mounting depth table, and why spacer rings make the problem worse.
+- [Why speakers stick out](https://flushmountmarine.com/jl-audio-speaker-sticks-out): Measured grille protrusion for every JL M6 size, mounting depth table, and why spacer rings make the problem worse.
 - [Ways to fix a speaker that sticks out, compared](https://flushmountmarine.com/ways-to-fix-a-speaker-that-sticks-out): Five fixes compared — molded recess ring, flat Starboard spacer, 3D-printed PETG ring, JL Luxe speakers, DIY fiberglass standoff — with cost, finish, and result.
 - [Install gallery](https://flushmountmarine.com/gallery): Installed rings sitting flush, rings on the bench, and the before-and-after illustration.
 
