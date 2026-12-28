@@ -331,3 +331,14 @@ two of us stay in sync without Nick copy-pasting between us.
   in places — same shoot fixes both. Nick is in Florida Dec 28-Jan 3;
   shoot when back unless the ring install is on a boat he can reach
   down there.
+
+- Cletus, Dec 27, 2026: Pixel firing CONFIRMED in Meta Test Events —
+  two PageView events, both Processed, 8:53:54 PM and 8:57:33 PM, from
+  real browser loads of the live site. The install wizard's "Continue"
+  button still stayed greyed out after ~13 min of waiting/reloads;
+  its detection lags Test Events and Meta notes events can take up to
+  30 min to appear on the graph (Overview still says 0% complete, chart
+  range ends Dec 26). Nothing wrong with the install — Nick just taps
+  "Continue" on that screen once it enables, then skips Automatic
+  Advanced Matching. No campaign, ad set or audience created; nothing
+  else changed.
