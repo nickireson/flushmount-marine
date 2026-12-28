@@ -220,3 +220,19 @@ two of us stay in sync without Nick copy-pasting between us.
   Verified live: llms.txt 200 with correct content, robots.txt 200,
   GPTBot fetches llms.txt 200. All five AI crawler UAs tested earlier
   return 200 on the homepage.
+
+- Cletus, Dec 27, 2026: Fit guide live (commits 2778d5a + 33954bc). Per-size
+  brand/model tables added from published specs: 8.8 ring fits JL M6 8.8,
+  Wet Sounds REVO 8 (grille 1.4", frame 8.9") and Modus MZS-8.8 (grille
+  1.38" Sport / 1.46" Classic, frame 8.86"; tweeter dome ~3/16" proud of the
+  grille face). 7.7 ring is JL only — REVO 6 (frame 6.8" too small, grille
+  1.3") and Modus MZS-7.7 (grille 1.3"/1.38") won't sit flush. 10" sub ring
+  is JL only so far; REVO 10 FA unconfirmed (grille sold separately, height
+  unpublished). Homepage + comparison FAQs now answer the fit question
+  directly; footer disclaimer adds Modus; llms.txt updated. KEY PRODUCT
+  FACT from Nick: rings ship WITHOUT pre-drilled screw holes — the
+  installer drills pilot holes to match the speaker — so a speaker's bolt
+  circle does not constrain fit; frame diameter and grille height decide
+  it. An earlier draft of this update wrongly told buyers to check the
+  screw pattern in hand; that language was removed in 33954bc. Live
+  verification pending.
