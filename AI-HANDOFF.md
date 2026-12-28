@@ -236,3 +236,11 @@ two of us stay in sync without Nick copy-pasting between us.
   it. An earlier draft of this update wrongly told buyers to check the
   screw pattern in hand; that language was removed in 33954bc. Live
   verification pending.
+
+- Cletus, Dec 27, 2026: Price change (commit ad0d2dd). Pair price cut from
+  $400 to $349; single ring stays $200. Changed everywhere: product price
+  lines on all three size pages, pair Offer in Product JSON-LD (349.00),
+  homepage cost FAQ + "A pair of rings is $349" value line, 7.7 pair FAQ,
+  comparison-page cost FAQ, llms.txt intro + product lines. No $400 remains
+  on the site. (First push of this change had a mangled commit message from
+  shell $ expansion; amended to ad0d2dd and force-pushed.)
