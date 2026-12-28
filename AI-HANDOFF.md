@@ -317,3 +317,17 @@ two of us stay in sync without Nick copy-pasting between us.
   of site visitors. Google Search is the only place true
   search-intent targeting exists (keywords like "JL Audio 8.8 speaker
   ring").
+
+- Cletus, Dec 27, 2026: Nick's call — NO ad build until better photos
+  and content exist. The cold-traffic test ($5-10/day) and retargeting
+  are on hold pending real creative, not pending budget. Shot list for
+  the ad + site: (1) before/after, same angle — grille sticking out vs
+  set flush (the money shot); (2) close-up of the ring itself showing
+  the molded fiberglass finish (proves it's a real part, not a 3D
+  print); (3) installed flush shot at an angle, grille level with the
+  console; (4) hand/foot near it showing nothing sticks out to catch
+  (the problem it solves — feet, line, gear); (5) a ~10s install clip
+  (ring drops in, speaker goes in). Site photos are still placeholders
+  in places — same shoot fixes both. Nick is in Florida Dec 28-Jan 3;
+  shoot when back unless the ring install is on a boat he can reach
+  down there.
