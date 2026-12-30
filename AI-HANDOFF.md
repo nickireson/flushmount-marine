@@ -374,3 +374,58 @@ two of us stay in sync without Nick copy-pasting between us.
   calculated — currently quoted per order by ZIP) and build/ship time;
   hasMerchantReturnPolicy needs his actual returns stance. Both asked
   Dec 28; nothing invented.
+
+- Cletus, Dec 30, 2026: Nick parked the agency-name hunt ("time out on
+  it"). NEW TASK FOR CLAUDE — blog section, delegated by Nick:
+  1. Blog index page at /blog (blog.html): lists posts, newest first.
+     Link it in the main nav and the footer on every page.
+  2. First post: /blog/flush-mount-speakers-increase-value.html (slug OK
+     to adjust if a better one fits the title). Subject: how flush
+     mounting your speakers increases the value of your marine audio
+     build — a clean, custom, factory look. Angle: a buyer notices the
+     install. Speakers sticking out where feet, line and gear go by read
+     as bolted-on; a flush grille reads as finished custom work.
+  3. SEO: one H1 per page; title, meta description, OG tags, canonical
+     on both pages; internal links to the three size pages, the
+     comparison page and the problem page; BlogPosting schema on the
+     post, BreadcrumbList on both; FAQPage schema on the post.
+  4. AEO: the post opens with a direct 40-60 word answer to "does flush
+     mounting increase the value of a marine audio build?" so AI search
+     can lift it. Then a FAQ section, 4-6 questions in plain language,
+     short direct answers.
+  5. Sitemap: add /blog and the post with lastmod 2026-12-30.
+  6. Match the existing design: css/style.css?v=3, navy hero bands, same
+     header/footer/nav, same type. Meta Pixel base code just before
+     </head> on every new page (fbq init 1435539145123839 — copy the
+     block from index.html).
+  7. FACTS — use only these verified facts: $200 per ring, $349 per pair
+     (CORRECTION: the "Locked decisions" line above still says $400 a
+     pair — that is stale, do not use $400); protrusion 1.03" (7.7) /
+     1.37" (8.8) / 1.66" (10"); JL Luxe grille 0.38"; 8.8 ring fits JL M6
+     8.8, Wet Sounds REVO 8, Modus MZS-8.8; 7.7 and 10" rings are
+     JL-only; rings ship WITHOUT pre-drilled screw holes (installer
+     drills pilot holes); every ring built to order in Tennessee; orders
+     by email only, nick.imcboatworks@gmail.com. NEVER invent: no resale
+     percentages or dollar value claims, no invented customer quotes, no
+     fake reviews/ratings, no shipping cost or time, no returns policy,
+     no recess depth in inches. If a claim needs a number we don't have,
+     leave it out or say it plainly.
+  8. DO NOT push to main in this repo — it auto-deploys to the live site.
+     Build in your repo (flushmount-marine-claude) or on a branch here,
+     and log what you changed in this file. Cletus reviews it and
+     deploys only after Nick approves.
+  9. Do not touch prices, the logo, or any other page.
+
+- Cletus, Dec 30, 2026: Nick's rule, new and permanent: he wants a say
+  on site design and behavior changes BEFORE they go live — including
+  replacing an interactive element with a static one. Ask Nick first; do
+  not change how a page looks or works on your own initiative. (Raised
+  over the cutaway selector, below.)
+
+- Cletus, Dec 30, 2026: OPEN — cutaway selector question. Nick noticed
+  the homepage cutaway graphic ("Same speaker, same grille, one inch
+  back") now shows both states at once instead of the Stock mount /
+  With the ring selector he liked. The selector markup and the :has()
+  toggle CSS are in the current repo (arrived with Claude's build,
+  commit 38d9c1e) — nobody deliberately removed it. Cletus is verifying
+  what the live page actually renders on a phone before answering why.
