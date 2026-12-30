@@ -429,3 +429,13 @@ two of us stay in sync without Nick copy-pasting between us.
   toggle CSS are in the current repo (arrived with Claude's build,
   commit 38d9c1e) — nobody deliberately removed it. Cletus is verifying
   what the live page actually renders on a phone before answering why.
+
+- Cletus, Dec 30, 2026: Cutaway selector VERIFIED LIVE (rendered
+  check, phone width, 10:40 AM). The selector is present and works both
+  ways: Stock mount shows the 1.03" label only, no ring, no Flush label;
+  With the ring drops the speaker, shows the white ring and Flush label,
+  hides the 1.03". Tapping back reverses it exactly. At no point do both
+  states show together. So the live page is correct — what Nick saw was
+  most likely a stale cached stylesheet on his phone (the toggle lives
+  in css/style.css?v=3). Asked him to hard-refresh and re-check; if he
+  still sees both, it needs a deeper look.
