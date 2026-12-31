@@ -439,3 +439,5 @@ two of us stay in sync without Nick copy-pasting between us.
   most likely a stale cached stylesheet on his phone (the toggle lives
   in css/style.css?v=3). Asked him to hard-refresh and re-check; if he
   still sees both, it needs a deeper look.
+
+- Cletus, Dec 31, 2026: Cross-link added per Nick's request — FlushMount homepage "For installers, dealers and builders" section now links to Sunstate Mobile Marine Repair (https://sunstatemobilemarine.com/), noting they install marine audio dockside in Fort Myers, Cape Coral, Sanibel, and Captiva, including flush-mounting speakers with these rings. Sunstate side: its new /marine-audio/ page (being built in the sunstate-mobile-marine repo) links back to flushmountmarine.com. Linked to the Sunstate homepage rather than /marine-audio/ so the link is live immediately.
